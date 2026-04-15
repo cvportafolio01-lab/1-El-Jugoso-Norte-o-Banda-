@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Jugoso - Norteño Banda | Música en Vivo</title>
+    <meta name="description" content="El Jugoso Norteño Banda - La mejor música norteña y de banda para tus eventos. Contáctanos para bodas, quinceañeras, fiestas y más.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lightbox CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <div class="brand-icon me-2">
+                    <svg class="tuba-icon" viewBox="0 0 100 100" width="45" height="45">
+                        <defs>
+                            <linearGradient id="fireGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ff4500"/>
+                                <stop offset="50%" style="stop-color:#ff8c00"/>
+                                <stop offset="100%" style="stop-color:#ffd700"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="url(#fireGradient)" stroke-width="3"/>
+                        <path d="M30 70 Q25 50 35 35 Q45 25 60 30 Q75 35 70 55 Q68 65 55 68 Q45 70 40 65 L35 75 Q32 78 28 75 Z M55 40 Q60 38 62 42 Q64 48 58 50 Q52 52 50 48 Q48 44 55 40 Z" 
+                              fill="url(#fireGradient)" class="tuba-body"/>
+                        <ellipse cx="32" cy="72" rx="8" ry="10" fill="url(#fireGradient)" opacity="0.9"/>
+                    </svg>
+                </div>
+                <span class="brand-text">El <span class="text-fire">Jugoso</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paquetes">Paquetes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#canciones">Canciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="fire-overlay"></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="container text-center">
+                <div class="tuba-hero" data-aos="zoom-in" data-aos-duration="1000">
+                    <svg class="tuba-main" viewBox="0 0 200 200" width="150" height="150">
+                        <defs>
+                            <linearGradient id="fireGradientLarge" x1="0%" y1="100%" x2="0%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ff4500"/>
+                                <stop offset="50%" style="stop-color:#ff8c00"/>
+                                <stop offset="100%" style="stop-color:#ffd700"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#fireGradientLarge)" stroke-width="4" filter="url(#glow)"/>
+                        <path d="M60 140 Q50 100 70 70 Q90 50 120 60 Q150 70 140 110 Q136 130 110 136 Q90 140 80 130 L70 150 Q64 156 56 150 Z M110 80 Q120 76 124 84 Q128 96 116 100 Q104 104 100 96 Q96 88 110 80 Z" 
+                              fill="url(#fireGradientLarge)" filter="url(#glow)" class="tuba-body-large"/>
+                        <ellipse cx="64" cy="144" rx="16" ry="20" fill="url(#fireGradientLarge)" opacity="0.9" filter="url(#glow)"/>
+                    </svg>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                    <span class="el-text">El</span>
+                    <span class="jugoso-text">Jugoso</span>
+                </h1>
+                <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Norteño Banda</h2>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="600">
+                    La música que enciende tu fiesta 🔥
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                    <a href="#contacto" class="btn btn-fire btn-lg me-3">
+                        <i class="bi bi-telephone-fill me-2"></i>Contáctanos
+                    </a>
+                    <a href="#paquetes" class="btn btn-outline-fire btn-lg">
+                        <i class="bi bi-music-note-list me-2"></i>Ver Paquetes
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#nosotros">
+                <i class="bi bi-chevron-double-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="section-dark py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Sobre Nosotros</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="about-image-container">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Captura%20de%20pantalla%202026-04-14%20211537-hQfJ0LJtz9zl42W7ME46mlGIzbhwnY.png" alt="El Jugoso Norteño Banda" class="img-fluid rounded-custom">
+                        <div class="image-fire-border"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-content">
+                        <h3 class="text-fire mb-4">¡Somos El Jugoso!</h3>
+                        <p class="lead text-light-gray">
+                            Somos un grupo de músicos apasionados por la música norteña y de banda, con más de 10 años de experiencia llevando alegría y tradición a cada evento.
+                        </p>
+                        <p class="text-light-gray">
+                            Nuestra misión es hacer de tu celebración un momento inolvidable con la mejor música en vivo. Ya sea una boda, quinceañera, fiesta patronal, cumpleaños o cualquier evento especial, El Jugoso está listo para prender tu fiesta.
+                        </p>
+                        <div class="about-features mt-4">
+                            <div class="feature-item">
+                                <i class="bi bi-music-note-beamed text-fire"></i>
+                                <span>Amplio Repertorio</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-people-fill text-fire"></i>
+                                <span>Músicos Profesionales</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-star-fill text-fire"></i>
+                                <span>+500 Eventos</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-geo-alt-fill text-fire"></i>
+                                <span>Cobertura Regional</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="paquetes" class="section-gradient py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Paquetes y Precios</h2>
+                <div class="title-divider"></div>
+                <p class="text-light-gray mt-3">Elige el paquete perfecto para tu evento</p>
+            </div>
+            
+            <!-- Seasonal Promotions Banner -->
+            <div class="promo-banner mb-5" data-aos="zoom-in">
+                <div class="promo-content">
+                    <i class="bi bi-fire promo-icon"></i>
+                    <div class="promo-text">
+                        <h4>🔥 PROMOCIÓN DE TEMPORADA 🔥</h4>
+                        <p>¡15% de descuento en paquetes para bodas durante Mayo y Junio!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Package 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3>Básico</h3>
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">5,000</span>
+                                <span class="period">MXN</span>
+                            </div>
+                        </div>
+                        <div class="package-body">
+                            <ul class="package-features">
+                                <li><i class="bi bi-check-circle-fill"></i> 2 horas de música en vivo</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 5 músicos</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Equipo de sonido básico</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Repertorio variado</li>
+                                <li class="disabled"><i class="bi bi-x-circle"></i> Iluminación</li>
+                                <li class="disabled"><i class="bi bi-x-circle"></i> Hora extra</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-outline-fire w-100">Contratar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card featured">
+                        <div class="featured-badge">Más Popular</div>
+                        <div class="package-header">
+                            <h3>Premium</h3>
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">8,500</span>
+                                <span class="period">MXN</span>
+                            </div>
+                        </div>
+                        <div class="package-body">
+                            <ul class="package-features">
+                                <li><i class="bi bi-check-circle-fill"></i> 4 horas de música en vivo</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 7 músicos</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Equipo de sonido profesional</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Repertorio personalizado</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Iluminación básica</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 1 hora extra incluida</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-fire w-100">Contratar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3>VIP</h3>
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">15,000</span>
+                                <span class="period">MXN</span>
+                            </div>
+                        </div>
+                        <div class="package-body">
+                            <ul class="package-features">
+                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de música en vivo</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 10 músicos</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Equipo de sonido premium</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Repertorio 100% personalizado</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Show de luces completo</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 2 horas extra incluidas</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-outline-fire w-100">Contratar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Pricing Info -->
+            <div class="pricing-info mt-5" data-aos="fade-up">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="info-card">
+                            <i class="bi bi-calendar-event"></i>
+                            <h5>Temporada Alta</h5>
+                            <p>Dic - Ene: +20% sobre precio base</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="info-card">
+                            <i class="bi bi-clock-history"></i>
+                            <h5>Hora Extra</h5>
+                            <p>$1,500 MXN por hora adicional</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="info-card">
+                            <i class="bi bi-geo-alt"></i>
+                            <h5>Viáticos</h5>
+                            <p>Fuera de zona: cotización especial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Songs Section -->
+    <section id="canciones" class="section-dark py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Nuestro Repertorio</h2>
+                <div class="title-divider"></div>
+                <p class="text-light-gray mt-3">Conoce todas las canciones que tocamos</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center" data-aos="zoom-in">
+                    <div class="songs-card">
+                        <div class="songs-icon">
+                            <i class="bi bi-music-note-list"></i>
+                        </div>
+                        <h3>Lista de Canciones</h3>
+                        <p class="text-light-gray mb-4">
+                            Descarga nuestra lista completa de canciones y elige tus favoritas para tu evento. 
+                            Contamos con más de 200 canciones de norteño, banda, cumbias y más.
+                        </p>
+                        <a href="canciones.pdf" class="btn btn-fire btn-lg" id="downloadPDF" target="_blank">
+                            <i class="bi bi-file-earmark-pdf me-2"></i>Descargar PDF
+                        </a>
+                        <p class="mt-3 small text-muted">
+                            <i class="bi bi-info-circle me-1"></i>
+                            ¿No encuentras tu canción favorita? ¡Contáctanos y la aprendemos para ti!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="section-gradient py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Galería de Fotos</h2>
+                <div class="title-divider"></div>
+                <p class="text-light-gray mt-3">Momentos inolvidables en nuestros eventos</p>
+            </div>
+            <div class="gallery-container" data-aos="fade-up">
+                <div class="row g-3" id="galleryGrid">
+                    <!-- Gallery items will be populated by JS or you can add manually -->
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800" data-lightbox="gallery" data-title="El Jugoso en concierto">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400" alt="Concierto" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800" data-lightbox="gallery" data-title="Música en vivo">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400" alt="Música en vivo" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800" data-lightbox="gallery" data-title="Evento especial">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400" alt="Evento" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800" data-lightbox="gallery" data-title="Fiesta inolvidable">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400" alt="Fiesta" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=800" data-lightbox="gallery" data-title="El Jugoso Norteño Banda">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=400" alt="Banda" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800" data-lightbox="gallery" data-title="Celebración">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400" alt="Celebración" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <i class="bi bi-zoom-in"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="section-dark py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Videos</h2>
+                <div class="title-divider"></div>
+                <p class="text-light-gray mt-3">Mira nuestras presentaciones en vivo</p>
+            </div>
+            <div class="video-carousel" data-aos="fade-up">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="video-card">
+                            <div class="video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="El Jugoso en vivo" allowfullscreen></iframe>
+                            </div>
+                            <div class="video-info">
+                                <h5>🎵 El Jugoso en Boda</h5>
+                                <p class="text-muted">Guadalajara, Jalisco</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="video-card">
+                            <div class="video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Quinceañera" allowfullscreen></iframe>
+                            </div>
+                            <div class="video-info">
+                                <h5>🎵 Quinceañera Espectacular</h5>
+                                <p class="text-muted">Zapopan, Jalisco</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section-gradient py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="fire-title">Contáctanos</h2>
+                <div class="title-divider"></div>
+                <p class="text-light-gray mt-3">¡Reserva tu fecha ahora!</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-info-card">
+                        <h4 class="mb-4">Información de Contacto</h4>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h6>Contacto</h6>
+                                <p>Armando</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h6>Teléfono</h6>
+                                <p><a href="tel:+523313250787">33 1325 0787</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon whatsapp">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h6>WhatsApp</h6>
+                                <p><a href="https://wa.me/523313250787" target="_blank">33 1325 0787</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h6>Email</h6>
+                                <p><a href="mailto:contacto@eljugoso.com">contacto@eljugoso.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="social-links mt-4">
+                            <h6 class="mb-3">Síguenos</h6>
+                            <a href="#" class="social-link facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-link instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-link youtube"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="social-link tiktok"><i class="bi bi-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-form-card">
+                        <h4 class="mb-4">Envíanos un Mensaje</h4>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+                                        <label for="nombre">Nombre completo</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="tel" class="form-control" id="telefono" placeholder="Tu teléfono" required>
+                                        <label for="telefono">Teléfono</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Tu email">
+                                        <label for="email">Email (opcional)</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="date" class="form-control" id="fecha" required>
+                                        <label for="fecha">Fecha del evento</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <select class="form-select" id="tipoEvento" required>
+                                            <option value="">Selecciona una opción</option>
+                                            <option value="boda">Boda</option>
+                                            <option value="quinceanera">Quinceañera</option>
+                                            <option value="cumpleanos">Cumpleaños</option>
+                                            <option value="fiesta-patronal">Fiesta Patronal</option>
+                                            <option value="corporativo">Evento Corporativo</option>
+                                            <option value="otro">Otro</option>
+                                        </select>
+                                        <label for="tipoEvento">Tipo de evento</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" id="mensaje" placeholder="Tu mensaje" style="height: 120px"></textarea>
+                                        <label for="mensaje">Mensaje (opcional)</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-fire btn-lg w-100">
+                                        <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="map-section mt-5" data-aos="fade-up">
+                <h4 class="text-center mb-4 text-fire">Zona de Cobertura</h4>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238856.44693453!2d-103.45416!3d20.676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb52fd39b%3A0xd63d9302bf865750!2sGuadalajara%2C%20Jalisco!5e0!3m2!1ses!2smx!4v1234567890" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: 15px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <p class="text-center text-light-gray mt-3">
+                    <i class="bi bi-geo-alt-fill text-fire me-2"></i>
+                    Guadalajara, Zapopan, Tlaquepaque, Tonalá y alrededores de Jalisco
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h3 class="text-fire">El Jugoso</h3>
+                        <p class="text-light-gray">Norteño Banda</p>
+                        <p class="small text-muted mt-3">
+                            La mejor música para tus eventos especiales. 
+                            Profesionalismo, calidad y pasión en cada presentación.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-4">Enlaces Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#paquetes">Paquetes</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-4">Contacto Directo</h5>
+                    <p class="text-light-gray">
+                        <i class="bi bi-telephone-fill text-fire me-2"></i>
+                        <a href="tel:+523313250787">33 1325 0787</a>
+                    </p>
+                    <p class="text-light-gray">
+                        <i class="bi bi-whatsapp text-success me-2"></i>
+                        <a href="https://wa.me/523313250787" target="_blank">WhatsApp</a>
+                    </p>
+                    <div class="footer-social mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center">
+                <p class="mb-0 text-muted small">
+                    © 2026 El Jugoso Norteño Banda. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/523313250787?text=Hola,%20me%20interesa%20contratar%20a%20El%20Jugoso%20para%20mi%20evento" 
+       class="whatsapp-float" 
+       target="_blank"
+       title="Contáctanos por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+        <span class="whatsapp-tooltip">¡Contáctanos!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
